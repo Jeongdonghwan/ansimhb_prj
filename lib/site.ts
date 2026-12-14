@@ -42,5 +42,5 @@ export const shareMeta = (key: string, alt: string, o: { title?: string; descrip
 };
 
 // 서치어드바이저(네이버)·서치콘솔(구글) 소유확인 — 도메인 등록 뒤 사용자에게 받는다
-export const NAVER_VERIFY = '';
-export const GOOGLE_VERIFY = '';
+export const NAVER_VERIFY = '1f5bcba6d884afc79bafbc77015d5b1ac276f24e';
+export const GOOGLE_VERIFY = 'sKGAbda_uoKS-gHL0VtJlkmjsaJUdVm6P1vKu4d0Y-A';
