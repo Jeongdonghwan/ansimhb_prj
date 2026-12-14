@@ -28,6 +28,7 @@ for f in (out / 'og').glob('*.jpg'):
         f.unlink(); n += 1
 print('og 정리: 지운 파일', n)
 PY
+python -I scripts/rss_posts.py out   # RSS = 최신 50편·본문 전체 (네이버 RSS 가이드, 2026-12-03)
 REMOTE=$(git remote get-url origin)
 # 바뀐 파일만 올린다 — deploy 브랜치 최신 커밋 위에 덧붙인다(og 이미지까지 매번 통째로 올리지 않게)
 GD="$PWD/.deploy.git"
