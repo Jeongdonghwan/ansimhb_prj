@@ -10,6 +10,7 @@ export const CONTACT = {
   phone: '1666-7448',
   hours: '24시간 운영',
   pay: '카드 결제 가능',
+  email: 'cool3996@naver.com', // 사용자 제공 2026-12-17
 };
 export const AREA = '서울·경기';
 

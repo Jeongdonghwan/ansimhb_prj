@@ -86,6 +86,7 @@ export const Footer = () => (
         <li><span>전화</span><a href={tel}>{CONTACT.phone}</a></li>
         <li><span>운영</span>{CONTACT.hours}</li>
         <li><span>결제</span>{CONTACT.pay}</li>
+        <li><span>이메일</span><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
       </ul>
     </div>
     <div className="wrap foot-bottom">© {new Date().getFullYear()} {BRAND} · 최종 수정 <time dateTime={UPDATED}>{UPDATED}</time> · 전화로 받은 위치·연락처는 배차 안내에만 씁니다.</div>

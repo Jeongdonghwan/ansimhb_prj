@@ -20,6 +20,7 @@ export const businessJsonLd = () => ({
   url: `${SITE_URL}/`,
   image: `${SITE_URL}/og/home.jpg`,
   telephone: CONTACT.phone,
+  email: CONTACT.email,
   paymentAccepted: '신용카드',
   openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '00:00', closes: '23:59' }],
   areaServed: [{ '@type': 'AdministrativeArea', name: '서울특별시' }, { '@type': 'AdministrativeArea', name: '경기도' }],
