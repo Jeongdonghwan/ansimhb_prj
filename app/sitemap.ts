@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     u('/', 1), u('/area/', 0.8), u('/guide/', 0.8), u('/qna/', 0.8), u('/about/', 0.6),
     ...SVC_ORDER.filter((k) => OPEN_PAGES.some((p) => p.service === k)).map((k) => u(`/service/${encodeURIComponent(SVC_SLUG[k])}/`, 0.8)),
-    ...getQnas().map((x) => u(qnaEncodedPath(x), 0.6)),
+    ...getQnas().map((x) => ({ ...u(qnaEncodedPath(x), 0.6), ...(x.date ? { lastModified: new Date(x.date) } : {}) })),
     ...openHubs().map((k) => u(areaEncodedPath(k), 0.7)),
     ...OPEN_PAGES.map((p) => u(pageEncodedPath(p), p.unit === 'A' && ['시', '시군'].includes(PLACES[p.place].kind) ? 0.7 : 0.6)),
   ];
